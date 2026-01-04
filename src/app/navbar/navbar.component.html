@@ -1,0 +1,16 @@
+<nav class="navbar">
+  <a routerLink="/home">Home</a>
+  <a routerLink="/about">About Us</a>
+
+
+  <ng-container *ngIf="!authService.isLoggedIn()">
+    <a routerLink="/signup">Signup</a>
+    <a routerLink="/login">Login</a>
+  </ng-container>
+
+  
+  <ng-container *ngIf="authService.isLoggedIn()">
+    <button (click)="logout()">Logout</button>
+  </ng-container>
+</nav>
+

@@ -1,0 +1,44 @@
+[
+  {
+    "Id": 0,
+    "Username": "Ram",
+    "Email": "Ram@gmail.com",
+    "Password": "Ram@1234",
+    "Phone": "6734251870"
+  },
+  {
+    "Id": 1,
+    "Username": "Admin",
+    "Email": "Admin@gmail.com",
+    "Password": "Admin1234",
+    "Phone": "6721346809"
+  },
+  {
+    "Id": 2,
+    "Username": "ragava",
+    "Email": "raghu@gmail.com",
+    "Password": "raghu@1",
+    "Phone": "2435167389"
+  },
+  {
+    "Id": 0,
+    "Username": "Rama",
+    "Email": "rama@gmail.com",
+    "Password": "Rama@1",
+    "Phone": "2435672890"
+  },
+  {
+    "Id": 0,
+    "Username": "Tanya",
+    "Email": "TANYA@Gmail.com",
+    "Password": "t@1234",
+    "Phone": "6732451091"
+  },
+  {
+    "Id": 0,
+    "Username": "Ramya",
+    "Email": "ramya@gmail.com",
+    "Password": "ramya@1",
+    "Phone": "1234567891"
+  }
+]
